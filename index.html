@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="dark">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>🦞 Curso OpenClaw Docker | ARCKHÉ AI</title>
@@ -11,7 +12,7 @@
       theme: {
         extend: {
           colors: {
-            primary: '#FACC15',
+            primary: '#6C67BD',
             dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' }
           }
         }
@@ -68,13 +69,13 @@
     html:not(.dark) .group:hover .group-hover\:text-purple-400 { color: #7c3aed; }
 
     /* Light mode - amber */
-    html:not(.dark) .text-amber-400 { color: #92400e; }
+    html:not(.dark) .text-amber-400 { color: #6C67BD; }
     html:not(.dark) .bg-amber-500\/20 { background-color: rgba(217,119,6,0.12); }
     html:not(.dark) .bg-amber-500\/10 { background-color: rgba(217,119,6,0.08); }
     html:not(.dark) .border-amber-500\/30 { border-color: rgba(217,119,6,0.25); }
     html:not(.dark) .hover\:bg-amber-500\/10:hover { background-color: rgba(217,119,6,0.08); }
-    html:not(.dark) .hover\:text-amber-400:hover { color: #92400e; }
-    html:not(.dark) .group:hover .group-hover\:text-amber-400 { color: #92400e; }
+    html:not(.dark) .hover\:text-amber-400:hover { color: #6C67BD; }
+    html:not(.dark) .group:hover .group-hover\:text-amber-400 { color: #6C67BD; }
 
     /* Light mode - teal */
     html:not(.dark) .text-teal-400 { color: #0d9488; }
@@ -96,13 +97,13 @@
 
     /* Light mode - remove gradients, specials, nav */
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .text-primary { color: #6C67BD; }
     html:not(.dark) .bg-primary\/10 { background-color: rgba(161,98,7,0.08); }
     html:not(.dark) .border-primary\/40 { border-color: rgba(161,98,7,0.25); }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255,255,255,0.95); }
 
     /* Responsive nav scroll */
@@ -669,7 +670,7 @@
       <div class="divide-y divide-dark-600">
         <div class="topic-item"><button onclick="toggleTopic(this)" class="w-full px-4 sm:px-6 py-3 flex items-center space-x-3 hover:bg-dark-700/50 transition-colors text-left"><span class="w-6 h-6 rounded-full bg-blue-500/20 text-blue-400 text-xs font-bold flex items-center justify-center flex-shrink-0">1</span><span class="text-base">📥</span><div class="min-w-0"><span class="font-medium text-sm sm:text-base">Clone do repositório</span><span class="text-neutral-500 text-xs sm:text-sm ml-1 sm:ml-2 hidden sm:inline">— git clone em qualquer plataforma</span></div></button>
           <div class="topic-explanation px-4 sm:px-6 pb-4"><div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-            <div><span class="text-blue-400 font-semibold text-sm">O que é:</span><p class="text-neutral-300 text-sm mt-1">Execute <code class="bg-dark-600 px-1 rounded text-xs">git clone https://github.com/linnoff88-dev/docker-openclaw.git</code> e depois <code class="bg-dark-600 px-1 rounded text-xs">cd docker-openclaw</code>. No Windows, use Git Bash, CMD ou PowerShell — todos funcionam.</p></div>
+            <div><span class="text-blue-400 font-semibold text-sm">O que é:</span><p class="text-neutral-300 text-sm mt-1">Execute <code class="bg-dark-600 px-1 rounded text-xs">git clone https://github.com/linnoff88-dev/arckhe-docker-openclaw.git</code> e depois <code class="bg-dark-600 px-1 rounded text-xs">cd docker-openclaw</code>. No Windows, use Git Bash, CMD ou PowerShell — todos funcionam.</p></div>
             <div><span class="text-blue-400 font-semibold text-sm">Por que aprender:</span><p class="text-neutral-300 text-sm mt-1">O clone traz o Dockerfile, docker-compose.yml, entrypoint.sh e o .env.example que sêo a base de tudo. Sem eles você nêo tem como subir o container.</p></div>
             <div><span class="text-blue-400 font-semibold text-sm">Conceitos-chave:</span><p class="text-neutral-300 text-sm mt-1">git clone = copia o repositório. cd = entra na pasta. ls (Linux/Mac) ou dir (Windows) = vê os arquivos. Precisa ter Git instalado. No Windows: git-scm.com.</p></div>
           </div></div>
